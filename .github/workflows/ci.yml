@@ -1,0 +1,13 @@
+name: RTL Lint & Sim
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install EDA tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y verilator iverilog yosys
+      - name: Lint and simulate
+        run: make -C sim lint sim synth
