@@ -1,9 +1,12 @@
+[![RTL Lint & Sim](https://github.com/yashkrdubey9-jpg/verilog-rtl-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/yashkrdubey9-jpg/verilog-rtl-lab/actions/workflows/ci.yml)
+
 # verilog-rtl-lab
 
 Curated, lint-clean Verilog RTL modules with self-checking testbenches, Yosys synthesis checks, and automated GitHub Actions CI.
 
 ## Repository Structure
 
+```text
 verilog-rtl-lab/
 ├── .github/workflows/ci.yml   # Verilator lint, Icarus sim, and Yosys synthesis CI
 ├── docs/                      # Architecture notes, register maps, waveform captures
@@ -11,6 +14,7 @@ verilog-rtl-lab/
 ├── sim/Makefile               # Per-module lint, simulation, synthesis, and clean targets
 ├── synth/out/                 # Local Yosys stat outputs (gitignored)
 └── tb/                        # Self-checking testbenches
+```
 
 ## Modules & Synthesis
 
